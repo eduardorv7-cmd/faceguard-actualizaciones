@@ -3,6 +3,15 @@
   <channel>
     <title>FaceGuard</title>
     <item>
+      <title>FaceGuard 2.4.13</title>
+      <pubDate>Sat, 14 Nov 2026 21:56:57 -0500</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>2.4.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>El indicador de brillo ya no se queda pegado</b>: al subir el brillo con el brillo extra al máximo (sobre todo justo después de encender la Mac), el indicador de brillo de macOS se quedaba en pantalla y gastaba batería. Ya no pasa.</li></ul>]]></description>
+      <enclosure url="https://github.com/eduardorv7-cmd/faceguard-actualizaciones/releases/download/v2.4.13/FaceGuard-2.4.13.zip" type="application/octet-stream" sparkle:edSignature="+YkW63/NIiOA7Xd2QQ6Qupfbnd1GN8XO1ggb3zZWtWcLmJNlMxO8/EHT5sCaWSL5RFWBNnpU7sXpOeETgKfMBw==" length="605972444"/>
+    </item>
+    <item>
       <title>FaceGuard 2.4.12</title>
       <pubDate>Fri, 06 Nov 2026 10:59:23 -0500</pubDate>
       <sparkle:version>53</sparkle:version>
