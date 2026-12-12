@@ -3,6 +3,15 @@
   <channel>
     <title>FaceGuard</title>
     <item>
+      <title>FaceGuard 2.4.14</title>
+      <pubDate>Fri, 11 Dec 2026 20:20:17 -0500</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>2.4.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Reconocimiento al día</b>: se actualizó UniFace (4.2.1 → 4.4.1). Se comprobó que las caras se reconocen igual que antes.</li><li><b>Clima más fiel</b>: una llovizna muy ligera (menos de 0,3 mm) ya no se dibuja como una escena completa de lluvia; se ve nublado y dice «Llovizna ligera».</li></ul>]]></description>
+      <enclosure url="https://github.com/eduardorv7-cmd/faceguard-actualizaciones/releases/download/v2.4.14/FaceGuard-2.4.14.zip" type="application/octet-stream" sparkle:edSignature="UyMl8dh4UEgWgTVnZJCB1LxYVTk8BZNOwqFImIs6QNQdpa3N+pRQHY00Nc8vXjg1SEpMF1IrJHJp+2EAYzQyAQ==" length="603914310"/>
+    </item>
+    <item>
       <title>FaceGuard 2.4.13</title>
       <pubDate>Sat, 14 Nov 2026 21:56:57 -0500</pubDate>
       <sparkle:version>54</sparkle:version>
