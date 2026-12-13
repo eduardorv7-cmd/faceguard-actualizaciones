@@ -3,6 +3,15 @@
   <channel>
     <title>FaceGuard</title>
     <item>
+      <title>FaceGuard 2.4.15</title>
+      <pubDate>Sat, 12 Dec 2026 22:39:11 -0500</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>2.4.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Ajustes nuevos</b>: otra cara para toda la ventana, con una barra abajo con el nombre de cada apartado y explicaciones cortas (la ⓘ abre el detalle).</li><li><b>Atajos en Inicio</b>: Máxima privacidad, Cortina, Alarma antirrobo y Abrir con tu cara se encienden y apagan de un toque.</li><li><b>Animación nueva al reconocerte</b>: en la pantalla bloqueada y al abrir apps protegidas, más rápida. Y un ícono nuevo.</li><li><b>Un toque a la barra espaciadora</b>: si no te reconoció con la Mac bloqueada, te vuelve a mirar.</li><li><b>Luz en los bordes</b>: a oscuras, la pantalla bloqueada te alumbra la cara (se puede apagar en Bloqueo).</li><li><b>Aviso si la cámara no está mirando</b>: porque no abre o porque otra app usa el micrófono.</li><li><b>Sonido al desbloquear</b>: opcional, viene apagado.</li><li><b>Menos avisos falsos de micrófono</b>: utilidades de sonido y «lo que está sonando» de macOS ya no cuentan como una llamada.</li><li>El tiempo que estuviste fuera ya no aparece al volver, salvo que lo actives.</li></ul>]]></description>
+      <enclosure url="https://github.com/eduardorv7-cmd/faceguard-actualizaciones/releases/download/v2.4.15/FaceGuard-2.4.15.zip" type="application/octet-stream" sparkle:edSignature="yMXhvyYFUDwOMnjqZ84Fqxj1d/youGxueNI6DWWPSE8W3LnMTHtpbkCzcntivpREmSjD/hn56HlINJRQQX17BQ==" length="603343233"/>
+    </item>
+    <item>
       <title>FaceGuard 2.4.14</title>
       <pubDate>Fri, 11 Dec 2026 20:20:17 -0500</pubDate>
       <sparkle:version>55</sparkle:version>
