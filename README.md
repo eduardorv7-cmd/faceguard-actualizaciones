@@ -10,7 +10,9 @@
 Aquí se publican los instaladores de **FaceGuard** y la lista de versiones (`appcast.xml`) que usan las
 actualizaciones automáticas de la app. El código de FaceGuard no está aquí.
 
-FaceGuard vigila con la cámara de tu Mac (todo se procesa en tu Mac): la bloquea cuando te vas, la abre
+**FaceGuard bloquea tu Mac cuando te vas y la abre con tu cara cuando vuelves.**
+
+Vigila con la cámara de tu Mac (todo se procesa en tu Mac): la bloquea cuando te vas, la abre
 cuando vuelves, tapa la pantalla si alguien más la mira y protege tus apps con tu cara. En el notch tiene
 además tu música con letra, el clima, el calendario, notas, una bandeja con AirDrop, respuestas rápidas a
 tus mensajes, el volumen y el brillo, lo que conectas (AirPods, mandos de PS4, PS5 o Xbox) con su batería, y un
@@ -18,6 +20,18 @@ espejo que toma fotos con temporizador o haciendo ✌️ a la cámara.
 
 <p align="center"><img src="notch.png" width="900" alt="El notch de FaceGuard: widgets, reproductor, notas, responder mensajes y una cara desconocida"></p>
 <p align="center"><sub>Capturas con datos de ejemplo.</sub></p>
+
+## Novedades de la 2.4.15
+
+<p align="center"><img src="ajustes.png" width="520" alt="Ajustes de FaceGuard: estado, atajos para encender y apagar, y barra de apartados"></p>
+<p align="center"><sub>Captura con datos de ejemplo.</sub></p>
+
+- **Ajustes nuevos**, con una barra abajo y explicaciones cortas.
+- **Atajos en Inicio**: Máxima privacidad, Cortina, Alarma antirrobo y Abrir con tu cara, de un toque.
+- **Animación e ícono nuevos** al reconocerte, en la pantalla bloqueada y en las apps protegidas.
+- **Un toque a la barra espaciadora** para que te vuelva a mirar.
+- **Luz en los bordes** para verte a oscuras, y sonido opcional al desbloquear.
+- **Aviso cuando la cámara no está mirando.**
 
 ## Instalar
 
